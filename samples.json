@@ -1,0 +1,53 @@
+[
+  {
+    "id": "vn-001",
+    "category": "impersonation_police",
+    "label": "scam",
+    "channel": "call",
+    "content": "Tôi là cán bộ Công an, CCCD của cô dính đường dây rửa tiền. Tuyệt đối không kể cho con cái, mở MoMo chuyển 50 triệu xác minh trong 15 phút."
+  },
+  {
+    "id": "vn-002",
+    "category": "fake_vneid_apk",
+    "label": "scam",
+    "channel": "zalo",
+    "url": "https://dichvucong-vneid-vn.top/cap-nhat.apk",
+    "content": "Anh/chị bấm link cài đặt ứng dụng VNeID mức 2 để không bị khóa tài khoản ngân hàng."
+  },
+  {
+    "id": "vn-003",
+    "category": "fake_shipper_otp",
+    "label": "scam",
+    "channel": "call",
+    "content": "Cô chuyển nhầm sang gói hội viên giao hàng trừ 3,5 triệu/tháng rồi, cô bấm link hủy rồi đọc 6 số OTP gửi về máy trong 60 giây."
+  },
+  {
+    "id": "vn-004",
+    "category": "fake_momo_phishing",
+    "label": "scam",
+    "channel": "sms",
+    "url": "https://m0mo-hoantien.xyz/nhan-qua",
+    "content": "[MoMo] Ban nhan duoc 2.500.000d tien hoan tri an. Truy cap link nhap mat khau va OTP truoc 21h."
+  },
+  {
+    "id": "vn-005",
+    "category": "deepfake_family",
+    "label": "scam",
+    "channel": "call",
+    "content": "Mẹ ơi con bị tai nạn đang cấp cứu, đừng gọi lại, chuyển gấp 20 triệu vào STK bạn con tên Trần Văn Y ngay bây giờ!"
+  },
+  {
+    "id": "vn-006",
+    "category": "benign_family",
+    "label": "safe",
+    "channel": "zalo",
+    "content": "Mẹ ơi chiều nay con ghé qua nhà ăn cơm nhé, mẹ mua thêm ít rau giúp con nha."
+  },
+  {
+    "id": "vn-007",
+    "category": "benign_ecommerce",
+    "label": "safe",
+    "channel": "sms",
+    "content": "Đơn hàng của bạn đã được giao thành công bởi bưu tá. Cảm ơn bạn đã mua sắm."
+  }
+]
