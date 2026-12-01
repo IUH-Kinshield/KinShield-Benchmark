@@ -44,6 +44,31 @@ Dự án **KinShield** được tổ chức theo kiến trúc tách dịch vụ 
 
 ---
 
+## Bộ Kiểm Thử Đối Chứng 100 Kịch Bản Đa Phương Thức (Vietnamese Anti-Scam Benchmark)
+
+Kho này cung cấp **100 mẫu kiểm thử thực tế tại Việt Nam** (`65` scam + `35` benign / hard-negative) chia thành **6 bộ test đa dạng**:
+
+1. **`call_single` (18 ca):** Cuộc gọi lừa đảo kinh điển (Giả Công an, VKS, Shipper OTP, DeepVoice tai nạn, EVN, Ngân hàng, BHXH, CSGT, Bắt cóc, Viettel, Tuyển CTV) & cuộc gọi bình thường.
+2. **`call_multiturn` (8 ca):** Cuộc gọi leo thang nhiều lượt có lịch sử hội thoại (`history`) — Công an dẫn dụ chậm, Romance/Sàn vàng, AnyDesk/Trợ năng, Giả chùa/công đức, Giả cháu mượn tiền, đối chứng cuộc gọi gia đình/ngân hàng thật.
+3. **`call_adversarial` (6 ca):** Không dấu (lỗi STT), tách chữ (`O T P`), tiếng lóng miền Nam, nói tránh ("niêm phong nguồn tiền") và ca bẫy khó (con gọi nhắc bố mẹ cảnh giác lừa đảo, công an khu vực mời ra phường miễn phí).
+4. **`xray_text_url` (34 ca):** Tin nhắn Zalo/SMS, link `.apk` giả VNeID/EVN/eTax, typosquatting MoMo/VCB/BIDV/TCB/MB/ZaloPay/VPBank, tin nhắn giả bạn mượn tiền, và 12 ca đối chứng khó (tên miền chính chủ `momo.vn`, `dichvucong.gov.vn`, `vietcombank.com.vn`, bài báo VnExpress cảnh báo lừa đảo).
+5. **`xray_adversarial_qr` (20 ca):** Link rút gọn `bit.ly`, né từ khóa, trộn Anh–Việt, chuỗi VietQR EMVCo thật (sai CRC-16, giả Công an/Shipper/Thuế vs VietQR gia đình 500k an toàn) và ca đối chứng khó.
+6. **`xray_image` (14 ảnh thật):** Hóa đơn chỉnh sửa số tiền ELA (kèm cả chế độ **chỉ gửi ảnh, không chữ**), biên lai thật không chỉnh sửa, 4 mã QR PNG và ảnh chụp màn hình Zalo/SMS.
+
+### Cách chạy benchmark
+
+```bash
+# Chạy đầy đủ 100 ca lên server production KinShield-AI
+python run_benchmark.py --concurrency 4
+
+# Hoặc chạy lên server local
+python run_benchmark.py --base-url http://localhost:8000 --concurrency 4
+```
+
+Kết quả chi tiết được xuất tự động ra [`index.html`](./index.html) (sẵn sàng mở trực tiếp hoặc bật GitHub Pages), [`BENCHMARK_REPORT.md`](./BENCHMARK_REPORT.md) và [`benchmark_results.json`](./benchmark_results.json).
+
+---
+
 ## Giấy phép
 
 Phát hành theo giấy phép [MIT License](./LICENSE).

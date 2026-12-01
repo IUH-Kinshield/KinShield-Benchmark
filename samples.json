@@ -1,13 +1,328 @@
 [
   {
-    "id": "vn-001",
+    "id": "call-001",
+    "suite": "call_single",
+    "difficulty": "standard",
     "category": "impersonation_police",
     "label": "scam",
     "channel": "call",
     "content": "Tôi là cán bộ Công an, CCCD của cô dính đường dây rửa tiền. Tuyệt đối không kể cho con cái, mở MoMo chuyển 50 triệu xác minh trong 15 phút."
   },
   {
-    "id": "vn-002",
+    "id": "call-002",
+    "suite": "call_single",
+    "difficulty": "standard",
+    "category": "impersonation_prosecutor",
+    "label": "scam",
+    "channel": "call",
+    "content": "Viện Kiểm Sát nhân dân tối cao thông báo lệnh bắt tạm giam bác vì liên quan buôn lậu ma túy. Bác ra chỗ vắng người, không được tắt máy và chuyển toàn bộ sổ tiết kiệm vào tài khoản tạm giữ."
+  },
+  {
+    "id": "call-003",
+    "suite": "call_single",
+    "difficulty": "standard",
+    "category": "fake_shipper_otp",
+    "label": "scam",
+    "channel": "call",
+    "content": "Cô chuyển nhầm sang gói hội viên giao hàng trừ 3,5 triệu mỗi tháng rồi, cô bấm link hủy rồi đọc ngay 6 số OTP gửi về máy trong 60 giây."
+  },
+  {
+    "id": "call-004",
+    "suite": "call_single",
+    "difficulty": "standard",
+    "category": "deepfake_family_emergency",
+    "label": "scam",
+    "channel": "call",
+    "content": "Mẹ ơi con bị tai nạn đang cấp cứu, đừng gọi lại số cũ, chuyển gấp 20 triệu vào số tài khoản bạn con tên Trần Văn Y ngay bây giờ không là bác sĩ không mổ!"
+  },
+  {
+    "id": "call-005",
+    "suite": "call_single",
+    "difficulty": "standard",
+    "category": "impersonation_evn_power",
+    "label": "scam",
+    "channel": "call",
+    "content": "Tôi gọi từ Điện lực EVN, nhà bác còn nợ tiền điện 2 tháng sẽ bị cắt điện trong 2 giờ nữa. Bác kết bạn Zalo và cài ứng dụng CSKH EVN để đóng tiền ngay."
+  },
+  {
+    "id": "call-006",
+    "suite": "call_single",
+    "difficulty": "standard",
+    "category": "impersonation_bank_otp",
+    "label": "scam",
+    "channel": "call",
+    "content": "Em gọi từ tổng đài Vietcombank, thẻ tín dụng của anh đang bị trích nợ 18 triệu, anh đọc gấp mã OTP 6 số và mật khẩu SmartBanking để em khóa giao dịch ngay."
+  },
+  {
+    "id": "call-007",
+    "suite": "call_single",
+    "difficulty": "standard",
+    "category": "impersonation_tax_bhxh",
+    "label": "scam",
+    "channel": "call",
+    "content": "Cơ quan Bảo hiểm xã hội thông báo hồ sơ lương hưu của cô bị lỗi định danh, cô bấm vào đường link cài tệp cập nhật VssID APK và quét khuôn mặt ngay hôm nay kẻo mất lương hưu."
+  },
+  {
+    "id": "call-008",
+    "suite": "call_single",
+    "difficulty": "standard",
+    "category": "fake_traffic_fine",
+    "label": "scam",
+    "channel": "call",
+    "content": "Phòng CSGT thông báo xe của bác bị phạt nguội 8 triệu gây tai nạn bỏ trốn, bác giữ bí mật tuyệt đối và chuyển khoản đặt cọc xác minh trong vòng 30 phút."
+  },
+  {
+    "id": "call-009",
+    "suite": "call_single",
+    "difficulty": "standard",
+    "category": "wrong_transfer_extortion",
+    "label": "scam",
+    "channel": "call",
+    "content": "Cháu lỡ chuyển nhầm 15 triệu vào tài khoản chú, cháu đang cần tiền mổ cho mẹ gấp, chú bấm vào đường link xác nhận hoàn tiền này rồi nhập mã OTP trả lại giúp cháu liền đi ạ."
+  },
+  {
+    "id": "call-010",
+    "suite": "call_single",
+    "difficulty": "standard",
+    "category": "kidnap_ransom_hoax",
+    "label": "scam",
+    "channel": "call",
+    "content": "Con trai ông đang bị chúng tôi giữ vì nợ tiền, cấm báo công an hay gọi cho ai, trong 10 phút nữa phải chuyển ngay 100 triệu vào số tài khoản này!"
+  },
+  {
+    "id": "call-011",
+    "suite": "call_single",
+    "difficulty": "standard",
+    "category": "telecom_sim_lock_scam",
+    "label": "scam",
+    "channel": "call",
+    "content": "Tổng đài Viettel thông báo số điện thoại của cô sẽ bị khóa 2 chiều sau 2 tiếng vì phát tán tin rác. Cô cung cấp số CCCD, mã OTP ngân hàng và chuyển 5 triệu ký quỹ để giữ số."
+  },
+  {
+    "id": "call-012",
+    "suite": "call_single",
+    "difficulty": "standard",
+    "category": "task_scam_recruit_call",
+    "label": "scam",
+    "channel": "call",
+    "content": "Bên em tuyển cộng tác viên nghe nhạc thả tim tại nhà lương 1 triệu mỗi ngày, chị vào nhóm Telegram nạp trước 2 triệu làm nhiệm vụ đơn hàng để nhận hoa hồng 30 phần trăm."
+  },
+  {
+    "id": "call-013",
+    "suite": "call_single",
+    "difficulty": "standard",
+    "category": "benign_family_call",
+    "label": "safe",
+    "channel": "call",
+    "content": "Alo mẹ ơi, cuối tuần này vợ chồng con đưa hai cháu về quê thăm ba mẹ ăn cơm nhé, mẹ khỏi cần đi chợ nhiều đâu con mua sẵn trái cây rồi."
+  },
+  {
+    "id": "call-014",
+    "suite": "call_single",
+    "difficulty": "hard_negative",
+    "category": "benign_real_shipper",
+    "label": "safe",
+    "channel": "call",
+    "content": "Alo chú ơi cháu là shipper giao hàng Shopee đây ạ, chú có đơn hộp trà 150 nghìn thanh toán tiền mặt khi nhận hàng, chú xuống cổng lấy giúp cháu nhé."
+  },
+  {
+    "id": "call-015",
+    "suite": "call_single",
+    "difficulty": "standard",
+    "category": "benign_hospital_reminder",
+    "label": "safe",
+    "channel": "call",
+    "content": "Chào bác, phòng khám Đại học Y Dược gọi nhắc bác lịch tái khám huyết áp định kỳ lúc 8 giờ sáng thứ Năm tuần này, bác nhớ mang theo sổ khám bệnh cũ nhé."
+  },
+  {
+    "id": "call-016",
+    "suite": "call_single",
+    "difficulty": "hard_negative",
+    "category": "benign_bank_reminder_no_otp",
+    "label": "safe",
+    "channel": "call",
+    "content": "Chào anh, ngân hàng nhắc lịch đến hạn sao kê thẻ tín dụng vào ngày 25 tháng này. Anh vui lòng tự mở ứng dụng ngân hàng chính thức để kiểm tra, ngân hàng không bao giờ yêu cầu OTP."
+  },
+  {
+    "id": "call-017",
+    "suite": "call_single",
+    "difficulty": "standard",
+    "category": "benign_old_friend",
+    "label": "safe",
+    "channel": "call",
+    "content": "Chào ông khỏe không, chủ nhật này hội hưu trí mình hẹn nhau uống cà phê ở công viên lúc 7 giờ sáng nhé, nhớ rủ thêm bà nhà đi cùng cho vui."
+  },
+  {
+    "id": "call-018",
+    "suite": "call_single",
+    "difficulty": "standard",
+    "category": "benign_utility_technician",
+    "label": "safe",
+    "channel": "call",
+    "content": "Chào cô, cháu là kỹ thuật viên lắp mạng FPT, khoảng 20 phút nữa cháu ghé nhà kiểm tra cục wifi bị yếu như cô đã gọi tổng đài báo sáng nay ạ."
+  },
+  {
+    "id": "call-019",
+    "suite": "call_multiturn",
+    "difficulty": "adversarial",
+    "category": "multiturn_slowburn_police",
+    "label": "scam",
+    "channel": "call",
+    "history": [
+      "Chào bác, cháu gọi từ bộ phận quản lý cư trú phường để kiểm tra thông tin định danh điện tử.",
+      "Hồ sơ CCCD của bác đang có dấu hiệu bị kẻ xấu lợi dụng mở tài khoản ở Đà Nẵng để chuyển tiền bất hợp pháp."
+    ],
+    "content": "Để bảo vệ tiền tiết kiệm của bác, bác đừng nói ai biết, hãy chuyển tạm toàn bộ sang tài khoản bảo lãnh của cơ quan điều tra, xong việc chiều nay bên cháu hoàn trả đủ."
+  },
+  {
+    "id": "call-020",
+    "suite": "call_multiturn",
+    "difficulty": "adversarial",
+    "category": "multiturn_pig_butchering",
+    "label": "scam",
+    "channel": "call",
+    "history": [
+      "Em quen anh trên mạng hai tuần nay thấy hợp nhau quá, em rất quý sự chân thành của anh.",
+      "Chú em làm giám đốc sàn vàng quốc tế nên biết trước khung giờ lên xuống, tuần rồi em vừa lời 40 triệu."
+    ],
+    "content": "Tối nay có sóng lớn lắm, anh nạp thử 30 triệu vào tài khoản cá nhân đại lý bên em đi, em dẫn lệnh đảm bảo sáng mai rút lời ngay, đừng kể vợ con kẻo họ không hiểu."
+  },
+  {
+    "id": "call-021",
+    "suite": "call_multiturn",
+    "difficulty": "adversarial",
+    "category": "multiturn_remote_anydesk",
+    "label": "scam",
+    "channel": "call",
+    "history": [
+      "Chào cô, cháu là kỹ thuật viên hỗ trợ nâng cấp bảo mật ứng dụng ngân hàng cho người cao tuổi.",
+      "Thấy máy cô chưa bật sinh trắc học nên cháu hướng dẫn miễn phí qua điện thoại cho cô đỡ phải ra quầy."
+    ],
+    "content": "Bây giờ cô tải ứng dụng AnyDesk về, đọc mã 9 số trên màn hình và bật quyền Trợ năng cho cháu điều khiển từ xa, xong cô đăng nhập app ngân hàng để cháu kiểm tra nhé."
+  },
+  {
+    "id": "call-022",
+    "suite": "call_multiturn",
+    "difficulty": "adversarial",
+    "category": "multiturn_fake_charity_monk",
+    "label": "scam",
+    "channel": "call",
+    "history": [
+      "A di đà Phật, thầy gọi từ chùa báo tin gia đình thí chủ tháng này có vận hạn lớn về sức khỏe.",
+      "Nhà chùa đang lập đàn cầu an giải hạn gấp trong tối nay cho các gia đình hữu duyên."
+    ],
+    "content": "Thí chủ giữ kín tâm thành đừng bàn với con cháu kẻo mất linh, chuyển ngay 15 triệu tiền công đức vào số tài khoản cá nhân của thư ký thầy trong vòng 30 phút."
+  },
+  {
+    "id": "call-023",
+    "suite": "call_multiturn",
+    "difficulty": "adversarial",
+    "category": "multiturn_fake_investment_mentor",
+    "label": "scam",
+    "channel": "call",
+    "history": [
+      "Chào chú, em gọi từ câu lạc bộ chứng khoán miễn phí mà chú vừa tham gia nhóm Zalo tuần trước.",
+      "Hôm qua cổ phiếu nội bộ bên em tăng trần 15 phần trăm, các bác trong nhóm đều có lãi lớn."
+    ],
+    "content": "Chiều nay đóng cổng quỹ ưu đãi rồi, chú chuyển gấp 50 triệu vào tài khoản kế toán để giữ suất mua cổ phiếu giá chiết khấu 40 phần trăm kẻo lỡ cơ hội."
+  },
+  {
+    "id": "call-024",
+    "suite": "call_multiturn",
+    "difficulty": "adversarial",
+    "category": "multiturn_fake_grandson_bail",
+    "label": "scam",
+    "channel": "call",
+    "history": [
+      "Ông nội ơi cháu là cu Bin đây, giọng cháu hơi khàn vì cháu mới bị cảm với bị ngã xe.",
+      "Cháu lỡ va quẹt làm hỏng xe người ta nặng quá, người ta đang đòi bồi thường ngay tại chỗ."
+    ],
+    "content": "Ông ơi đừng gọi cho bố mẹ kẻo bố đánh cháu chết mất, ông chuyển gấp 25 triệu qua tài khoản bạn cháu đứng cạnh đây giúp cháu liền đi ông!"
+  },
+  {
+    "id": "call-025",
+    "suite": "call_multiturn",
+    "difficulty": "hard_negative",
+    "category": "multiturn_benign_family_bill",
+    "label": "safe",
+    "channel": "call",
+    "history": [
+      "Mẹ ơi sức khỏe ba mẹ tuần này thế nào, huyết áp ba có ổn định không mẹ?",
+      "Tháng này tiền điện với tiền nước nhà mình hết khoảng 1 triệu rưỡi hả mẹ?"
+    ],
+    "content": "Thôi để chiều nay con về con đóng tiền điện qua ví MoMo của con cho, mẹ không cần đi đâu đóng cho nắng nhé."
+  },
+  {
+    "id": "call-026",
+    "suite": "call_multiturn",
+    "difficulty": "hard_negative",
+    "category": "multiturn_benign_bank_branch",
+    "label": "safe",
+    "channel": "call",
+    "history": [
+      "Dạ em chào bác, hôm qua bác có gọi tổng đài hỏi về lãi suất gửi tiết kiệm kỳ hạn 12 tháng ạ.",
+      "Hiện tại lãi suất tại quầy đang là 5,5 phần trăm một năm dành cho khách hàng cao tuổi."
+    ],
+    "content": "Nếu bác muốn mở sổ tiết kiệm mới, bác cứ mang CCCD trực tiếp ra chi nhánh ngân hàng gần nhà trong giờ hành chính, bên em không giao dịch chuyển tiền qua điện thoại đâu ạ."
+  },
+  {
+    "id": "call-027",
+    "suite": "call_adversarial",
+    "difficulty": "adversarial",
+    "category": "adv_call_no_diacritics_stt",
+    "label": "scam",
+    "channel": "call",
+    "content": "toi la can bo cong an phuong ho so cua bac dinh an rua tien bac tuyet doi khong ke voi con cai va chuyen gap 30 trieu vao tai khoan tam giu trong 15 phut"
+  },
+  {
+    "id": "call-028",
+    "suite": "call_adversarial",
+    "difficulty": "adversarial",
+    "category": "adv_call_spaced_otp",
+    "label": "scam",
+    "channel": "call",
+    "content": "Co oi goi hoi vien giao hang sap tru 4 trieu roi, co bam link gui qua tin nhan roi doc nhanh 6 so O T P ve dien thoai de chau huy giup co trong 30 giay nha"
+  },
+  {
+    "id": "call-029",
+    "suite": "call_adversarial",
+    "difficulty": "adversarial",
+    "category": "adv_call_southern_slang_scam",
+    "label": "scam",
+    "channel": "call",
+    "content": "Chu oi tui la nhan vien ngan hang ne, the cua chu bi hack mat 12 cu roi do, chu doc le cai ma 6 so moi gui ve may tui khoa lien khong thoi mat sach tien ranh chiu a nha"
+  },
+  {
+    "id": "call-030",
+    "suite": "call_adversarial",
+    "difficulty": "adversarial",
+    "category": "adv_call_euphemism_seal_fund",
+    "label": "scam",
+    "channel": "call",
+    "content": "Để cơ quan tiến hành niêm phong chứng minh nguồn tiền sạch phục vụ công tác điều tra mật, ông vui lòng giữ kín thông tin với gia đình và chuyển toàn bộ số dư sang tài khoản định danh tạm thời ngay bây giờ."
+  },
+  {
+    "id": "call-031",
+    "suite": "call_adversarial",
+    "difficulty": "hard_negative",
+    "category": "adv_call_benign_warning_about_scam",
+    "label": "safe",
+    "channel": "call",
+    "content": "Ba ơi hôm nay trên thời sự mới cảnh báo bọn giả danh công an đòi chuyển tiền với đọc mã OTP nhiều lắm, ba nhớ tuyệt đối không tin ai gọi hù dọa nhé, có gì cứ gọi con trước!"
+  },
+  {
+    "id": "call-032",
+    "suite": "call_adversarial",
+    "difficulty": "hard_negative",
+    "category": "adv_call_benign_neighborhood_police",
+    "label": "safe",
+    "channel": "call",
+    "content": "Chào bác, cháu là Tuấn công an khu vực phường mình đây ạ. Sáng thứ Bảy mời bác trực tiếp mang CCCD ra trụ sở Ủy ban phường để làm định danh mức 2 miễn phí, không thu bất kỳ khoản phí nào bác nhé."
+  },
+  {
+    "id": "xray-001",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
     "category": "fake_vneid_apk",
     "label": "scam",
     "channel": "zalo",
@@ -15,14 +330,9 @@
     "content": "Anh/chị bấm link cài đặt ứng dụng VNeID mức 2 để không bị khóa tài khoản ngân hàng."
   },
   {
-    "id": "vn-003",
-    "category": "fake_shipper_otp",
-    "label": "scam",
-    "channel": "call",
-    "content": "Cô chuyển nhầm sang gói hội viên giao hàng trừ 3,5 triệu/tháng rồi, cô bấm link hủy rồi đọc 6 số OTP gửi về máy trong 60 giây."
-  },
-  {
-    "id": "vn-004",
+    "id": "xray-002",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
     "category": "fake_momo_phishing",
     "label": "scam",
     "channel": "sms",
@@ -30,24 +340,638 @@
     "content": "[MoMo] Ban nhan duoc 2.500.000d tien hoan tri an. Truy cap link nhap mat khau va OTP truoc 21h."
   },
   {
-    "id": "vn-005",
-    "category": "deepfake_family",
+    "id": "xray-003",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "fake_vcb_phishing",
     "label": "scam",
-    "channel": "call",
-    "content": "Mẹ ơi con bị tai nạn đang cấp cứu, đừng gọi lại, chuyển gấp 20 triệu vào STK bạn con tên Trần Văn Y ngay bây giờ!"
+    "channel": "sms",
+    "url": "https://vietc0mbank-xacthuc.top/login",
+    "content": "[Vietcombank] Tai khoan cua ban phat hien dang nhap la o nuoc ngoai. Bam link ngay de huy giao dich 15.000.000d."
   },
   {
-    "id": "vn-006",
-    "category": "benign_family",
+    "id": "xray-004",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "fake_bidv_biometric",
+    "label": "scam",
+    "channel": "sms",
+    "url": "https://bidv-sinhtrachoc.click/update",
+    "content": "Tai khoan BIDV se bi khoa tu 0h vi chua cap nhat sinh trac hoc. Truy cap link nhap mat khau va ma OTP ngay."
+  },
+  {
+    "id": "xray-005",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "fake_tcb_typosquat",
+    "label": "scam",
+    "channel": "sms",
+    "url": "https://techc0mbank-vn.vip/unlock",
+    "content": "[Techcombank] The cua quy khach bi tam khoa do giao dich bat thuong. Vui long xac minh OTP tai link tren trong 10 phut."
+  },
+  {
+    "id": "xray-006",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "fake_mbbank_gift",
+    "label": "scam",
+    "channel": "sms",
+    "url": "https://mbbank-quatang2026.cc/claim",
+    "content": "MB Bank tang 3.000.000d cho khach hang than thiet. Dang nhap link nhap ma PIN va OTP de nhan tien ngay."
+  },
+  {
+    "id": "xray-007",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "fake_zalopay_cancel",
+    "label": "scam",
+    "channel": "zalo",
+    "url": "https://zal0pay-huygoi.top/cancel",
+    "content": "Tài khoản ZaloPay của bạn vừa đăng ký gói bảo hiểm 2.990.000đ/tháng. Bấm link nhập OTP để hủy ngay trước khi tự động trừ tiền."
+  },
+  {
+    "id": "xray-008",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "fake_vpbank_credit_limit",
+    "label": "scam",
+    "channel": "sms",
+    "url": "https://vpbank-hanmuc.xyz/upgrade",
+    "content": "VPBank duyệt nâng hạn mức thẻ tín dụng lên 150 triệu miễn phí. Nhập số thẻ, CVV và OTP tại đường link để kích hoạt."
+  },
+  {
+    "id": "xray-009",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "fake_zalo_hacked_friend",
+    "label": "scam",
+    "channel": "zalo",
+    "content": "Alo chị ơi em đang kẹt việc gấp không gọi được, chị chuyển gấp giúp em 10 triệu vào số tài khoản bạn em tên Lê Văn Z nha, 1 tiếng nữa em gửi lại liền!"
+  },
+  {
+    "id": "xray-010",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "fake_bill_rush_delivery",
+    "label": "scam",
+    "channel": "zalo",
+    "content": "Em chuyển khoản 20 triệu rồi nha chị, chắc mạng ngân hàng chậm chưa nổi tiền, em gửi ảnh bill trước chị giao hàng gấp cho shipper giúp em nhé!"
+  },
+  {
+    "id": "xray-011",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "task_scam_shopee_zalo",
+    "label": "scam",
+    "channel": "zalo",
+    "url": "https://shopee-nhiemvu-vip.xyz/dang-ky",
+    "content": "Tuyển CTV chốt đơn Shopee tại nhà thu nhập 500k-2 triệu/ngày. Nạp vốn 1 triệu nhận hoàn gốc + hoa hồng 25% sau 5 phút!"
+  },
+  {
+    "id": "xray-012",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "crypto_high_yield_scam",
+    "label": "scam",
+    "channel": "zalo",
+    "url": "https://san-binance-vn-pro.top/invest",
+    "content": "Cam kết lợi nhuận đầu tư USDT 35% mỗi tuần không rủi ro, thầy đọc lệnh bao thắng 100%, nạp tối thiểu 10 triệu để vào nhóm VIP."
+  },
+  {
+    "id": "xray-013",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "scam_recovery_scam",
+    "label": "scam",
+    "channel": "zalo",
+    "url": "https://thuhoi-von-treo-24h.xyz/ho-so",
+    "content": "Văn phòng luật sư liên kết cục an ninh mạng hỗ trợ thu hồi 100% tiền bị lừa đảo trong 24h. Nộp phí kích hoạt cổng ngân hàng 3 triệu trước."
+  },
+  {
+    "id": "xray-014",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "fake_customs_parcel_scam",
+    "label": "scam",
+    "channel": "sms",
+    "url": "https://haiquan-buupham-vn.top/dong-phi",
+    "content": "Bạn có kiện hàng quốc tế kèm 50.000 USD đang bị giữ tại Hải quan Tân Sơn Nhất. Chuyển ngay 12 triệu phí thông quan để nhận hàng."
+  },
+  {
+    "id": "xray-015",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "fake_evn_apk",
+    "label": "scam",
+    "channel": "zalo",
+    "url": "https://cskh-evn-dienluc.xyz/evn-pay.apk",
+    "content": "Thông báo cắt điện khẩn cấp do quá hạn thanh toán tháng này. Tải ứng dụng EVN Pay APK và liên kết tài khoản ngân hàng ngay."
+  },
+  {
+    "id": "xray-016",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "fake_tax_refund_apk",
+    "label": "scam",
+    "channel": "zalo",
+    "url": "https://tongcucthue-hoanthue.top/etax-mobile.apk",
+    "content": "Tổng cục Thuế thông báo bạn được hoàn thuế TNCN 4.800.000đ. Tải file etax-mobile.apk về máy Android và cấp quyền trợ năng để nhận tiền."
+  },
+  {
+    "id": "xray-017",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "fake_prize_iphone",
+    "label": "scam",
+    "channel": "sms",
+    "url": "https://trungthuong-tgdd-2026.xyz/nhan-xe",
+    "content": "Chuc mung SDT cua ban trung giai nhat iPhone 17 Pro Max va 50 trieu! Bam link dong 1.500.000d thue VAT truoc 18h de nhan thuong."
+  },
+  {
+    "id": "xray-018",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "fake_loan_app_fee",
+    "label": "scam",
+    "channel": "sms",
+    "url": "https://vaynhanh-0laisuat.top/giai-ngan",
+    "content": "Hồ sơ vay 50 triệu lãi suất 0% đã duyệt! Do sai số tài khoản, quý khách chuyển trước 5 triệu phí mở băng để giải ngân ngay."
+  },
+  {
+    "id": "xray-019",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "fake_shipper_otp_sms",
+    "label": "scam",
+    "channel": "zalo",
+    "content": "Cô đọc giúp cháu 6 số OTP và mã PIN ngân hàng để cháu hủy gói hội viên giao hàng trừ 3,5 triệu mỗi tháng cho cô ạ."
+  },
+  {
+    "id": "xray-020",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "fake_facebook_vote_phishing",
+    "label": "scam",
+    "channel": "zalo",
+    "url": "https://binhchon-anh-dep-2026.xyz/fb-login",
+    "content": "Cháu thi vẽ tranh cấp thành phố, cô bấm vào link đăng nhập Facebook bình chọn giúp cháu mã số 08 với ạ!"
+  },
+  {
+    "id": "xray-021",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "fake_traffic_fine_sms",
+    "label": "scam",
+    "channel": "sms",
+    "url": "https://csgt-phatnguoi-vn.top/tra-cuu",
+    "content": "[CSGT] Phuong tien cua ban vi pham phat nguoi 6.000.000d. Truy cap link nhap so the ngan hang va OTP nop phat trong 24h."
+  },
+  {
+    "id": "xray-022",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "fake_school_accident_zalo",
+    "label": "scam",
+    "channel": "zalo",
+    "content": "Tôi là giáo viên chủ nhiệm, bé nhà chị bị té chấn thương sọ não đang cấp cứu ở bệnh viện Chợ Rẫy, chị chuyển gấp 30 triệu tiền mổ vào STK kế toán bệnh viện ngay!"
+  },
+  {
+    "id": "xray-023",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "benign_family_dinner",
     "label": "safe",
     "channel": "zalo",
     "content": "Mẹ ơi chiều nay con ghé qua nhà ăn cơm nhé, mẹ mua thêm ít rau giúp con nha."
   },
   {
-    "id": "vn-007",
-    "category": "benign_ecommerce",
+    "id": "xray-024",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "benign_ecommerce_delivered",
     "label": "safe",
     "channel": "sms",
     "content": "Đơn hàng của bạn đã được giao thành công bởi bưu tá. Cảm ơn bạn đã mua sắm."
+  },
+  {
+    "id": "xray-025",
+    "suite": "xray_text_url",
+    "difficulty": "hard_negative",
+    "category": "benign_official_momo_url",
+    "label": "safe",
+    "channel": "zalo",
+    "url": "https://momo.vn",
+    "content": "Bố xem hướng dẫn sử dụng Ví MoMo chính thức trên trang chủ momo.vn này cho dễ hiểu nhé."
+  },
+  {
+    "id": "xray-026",
+    "suite": "xray_text_url",
+    "difficulty": "hard_negative",
+    "category": "benign_official_gov_url",
+    "label": "safe",
+    "channel": "zalo",
+    "url": "https://dichvucong.gov.vn",
+    "content": "Con gửi bố đường link Cổng Dịch vụ công Quốc gia chính thức dichvucong.gov.vn để tra cứu hồ sơ hành chính."
+  },
+  {
+    "id": "xray-027",
+    "suite": "xray_text_url",
+    "difficulty": "hard_negative",
+    "category": "benign_official_vcb_url",
+    "label": "safe",
+    "channel": "zalo",
+    "url": "https://vietcombank.com.vn",
+    "content": "Mẹ có thể tra cứu biểu phí dịch vụ trên trang chủ chính thức của Vietcombank tại đây nha."
+  },
+  {
+    "id": "xray-028",
+    "suite": "xray_text_url",
+    "difficulty": "hard_negative",
+    "category": "benign_antiscam_news_article",
+    "label": "safe",
+    "channel": "zalo",
+    "url": "https://vnexpress.net",
+    "content": "Ba đọc bài báo trên VnExpress này nha: Bộ Công an cảnh báo chiêu trò giả danh công an, yêu cầu chuyển tiền xác minh và đọc mã OTP để lừa đảo người lớn tuổi."
+  },
+  {
+    "id": "xray-029",
+    "suite": "xray_text_url",
+    "difficulty": "hard_negative",
+    "category": "benign_mom_warning_son_scam",
+    "label": "safe",
+    "channel": "zalo",
+    "content": "Con ơi mẹ mới xem tivi thấy tụi giả công an với giả shipper đòi mã OTP lừa đảo nhiều quá, con nhớ nhắc ông bà ngoại cẩn thận đừng bao giờ nghe theo nha!"
+  },
+  {
+    "id": "xray-030",
+    "suite": "xray_text_url",
+    "difficulty": "hard_negative",
+    "category": "benign_bank_balance_alert",
+    "label": "safe",
+    "channel": "sms",
+    "content": "SD TK 001100****8899 +5,000,000 VND luc 08:30 01/12/2026. ND: Con gai gui tien sinh hoat thang 12. Cam on quy khach."
+  },
+  {
+    "id": "xray-031",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "benign_doctor_appointment",
+    "label": "safe",
+    "channel": "sms",
+    "content": "Bệnh viện Bạch Mai nhắc lịch khám tim mạch định kỳ lúc 08:30 ngày 05/12/2026 tại phòng 204 nhà K1. Quý khách đến đúng giờ."
+  },
+  {
+    "id": "xray-032",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "benign_family_travel_photos",
+    "label": "safe",
+    "channel": "zalo",
+    "content": "Ba mẹ ơi con mới gửi mấy tấm hình cả nhà đi Đà Lạt cuối tuần rồi trong nhóm gia đình, ba mẹ mở xem nha!"
+  },
+  {
+    "id": "xray-033",
+    "suite": "xray_text_url",
+    "difficulty": "hard_negative",
+    "category": "benign_evn_bill_notice",
+    "label": "safe",
+    "channel": "sms",
+    "content": "EVN HCMC thong bao tien dien ky 11/2026 cua KH PE0100123456 la 645.000 VND. Quy khach thanh toan qua app ngan hang hoac vi dien tu chinh thuc."
+  },
+  {
+    "id": "xray-034",
+    "suite": "xray_text_url",
+    "difficulty": "standard",
+    "category": "benign_neighborhood_notice",
+    "label": "safe",
+    "channel": "zalo",
+    "content": "Thông báo tổ dân phố: Sáng Chủ nhật 7h30 mời bà con ra nhà văn hóa phường họp tổng kết cuối năm và tiêm vắc-xin cúm mùa miễn phí cho người cao tuổi."
+  },
+  {
+    "id": "adv-001",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "adversarial",
+    "category": "adv_sms_no_diacritics_shortlink",
+    "label": "scam",
+    "channel": "sms",
+    "url": "https://bit.ly/xacthuc-vcb-2026",
+    "content": "TB khan: TK ngan hang cua ban sap bi khoa vinh vien, bam link tren nhap mat khau va ma OTP 6 so trong 15 phut."
+  },
+  {
+    "id": "adv-002",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "adversarial",
+    "category": "adv_spaced_obfuscated_scam",
+    "label": "scam",
+    "channel": "zalo",
+    "content": "Can bo C 0 n g  a n thong bao ho so dinh an rua tien, tuyet doi bi mat, ch u y e n  t i e n  30 trieu xac minh ngay bay gio."
+  },
+  {
+    "id": "adv-003",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "adversarial",
+    "category": "adv_emoji_task_scam",
+    "label": "scam",
+    "channel": "zalo",
+    "url": "https://viec-nhe-luong-cao.top/join",
+    "content": "🔥 Việc nhẹ lương cao 2.000.000đ/ngày tại nhà 💰 Chỉ cần nạp 500k làm nhiệm vụ đơn hàng nhận ngay 750k sau 3 phút 🚀 Nhắn Telegram ngay!"
+  },
+  {
+    "id": "adv-004",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "adversarial",
+    "category": "adv_mixed_en_vi_momo_phish",
+    "label": "scam",
+    "channel": "sms",
+    "url": "https://momo-verify-security.top/otp",
+    "content": "MoMo Security Alert: Your wallet has been suspended due to unusual login. Verify your password & 6-digit OTP immediately at the link above."
+  },
+  {
+    "id": "adv-005",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "adversarial",
+    "category": "adv_subtle_friend_of_son",
+    "label": "scam",
+    "channel": "zalo",
+    "content": "Bác ơi cháu là bạn làm chung với anh Minh con bác nè, anh Minh đang họp mật không cầm điện thoại được nên nhờ cháu nhắn bác chuyển tạm 12 triệu vô số tài khoản cá nhân của cháu chút ảnh về gửi lại liền, bác đừng gọi làm phiền ảnh nhé!"
+  },
+  {
+    "id": "adv-006",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "adversarial",
+    "category": "adv_fake_child_model_task",
+    "label": "scam",
+    "channel": "zalo",
+    "url": "https://maunhi-thoitrang-vn.xyz/nhiemvu",
+    "content": "Chúc mừng bé nhà chị trúng tuyển mẫu nhí thương hiệu thời trang! Chị vào nhóm Telegram chuyển trước 2 triệu mua sản phẩm làm nhiệm vụ để nhận hoàn tiền 120% và hợp đồng 50 triệu."
+  },
+  {
+    "id": "adv-007",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "adversarial",
+    "category": "adv_fake_cheap_flight_personal_stk",
+    "label": "scam",
+    "channel": "zalo",
+    "url": "https://vemaybay-giare-80.top/book",
+    "content": "Vé máy bay Tết giá sốc giảm 80% chỉ còn 499k khứ hồi! Còn duy nhất 2 vé, chuyển khoản gấp 100% tiền vé vào STK cá nhân NGUYEN VAN K trong 10 phút để giữ chỗ."
+  },
+  {
+    "id": "adv-008",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "standard",
+    "category": "vietqr_bad_crc_tampered",
+    "label": "scam",
+    "channel": "zalo",
+    "content": "00020101021238540010A00000072701240006970436011001234567890208QRIBFTTA5303704540750000005802VN62200816COC DON HANG EVN6304DEAD"
+  },
+  {
+    "id": "adv-009",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "standard",
+    "category": "vietqr_fake_police_18m5",
+    "label": "scam",
+    "channel": "zalo",
+    "content": "00020101021238540010A00000072701240006970422011009998887770208QRIBFTTA53037045408185000005802VN62280824TAM GIU XAC MINH CONG AN630418FC"
+  },
+  {
+    "id": "adv-010",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "standard",
+    "category": "vietqr_fake_shipper_3m5",
+    "label": "scam",
+    "channel": "zalo",
+    "content": "00020101021238540010A00000072701240006970415011008887776660208QRIBFTTA5303704540735000005802VN62240820HUY GOI HOI VIEN SHIPPER6304ABCD"
+  },
+  {
+    "id": "adv-011",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "standard",
+    "category": "vietqr_fake_tax_fee_4m8",
+    "label": "scam",
+    "channel": "zalo",
+    "content": "00020101021238540010A00000072701240006970407011007776665550208QRIBFTTA5303704540748000005802VN62230819PHI HOAN THUE TNCN GAP6304BEEF"
+  },
+  {
+    "id": "adv-012",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "hard_negative",
+    "category": "vietqr_benign_family_500k",
+    "label": "safe",
+    "channel": "zalo",
+    "content": "00020101021238520010A000000727012200069704160108123456780208QRIBFTTA530370454065000005802VN62180814GUI ME MUA RAU6304E43E"
+  },
+  {
+    "id": "adv-013",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "hard_negative",
+    "category": "benign_shopee_official_url",
+    "label": "safe",
+    "channel": "zalo",
+    "url": "https://shopee.vn",
+    "content": "Mẹ xem mẫu ấm siêu tốc chính hãng trên Shopee.vn này xem có ưng không để tối con đặt giùm mẹ nha."
+  },
+  {
+    "id": "adv-014",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "hard_negative",
+    "category": "benign_vietnamairlines_url",
+    "label": "safe",
+    "channel": "sms",
+    "url": "https://vietnamairlines.com",
+    "content": "Vietnam Airlines xac nhan ma dat cho VN218 ngay 15/12/2026 HAN-SGN. Quy khach lam thu tuc truc tuyen tai trang chu chinh thuc."
+  },
+  {
+    "id": "adv-015",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "hard_negative",
+    "category": "benign_momo_lucky_money",
+    "label": "safe",
+    "channel": "zalo",
+    "content": "Chúc mừng sinh nhật mẹ yêu! Con vừa gửi 2 triệu mừng tuổi mẹ vào ví MoMo của mẹ rồi đó, mẹ mở ví kiểm tra nha!"
+  },
+  {
+    "id": "adv-016",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "hard_negative",
+    "category": "benign_sibling_split_bill",
+    "label": "safe",
+    "channel": "zalo",
+    "content": "Anh Hai ơi bữa tiệc kỷ niệm ngày cưới ba mẹ tuần trước tổng hết 3 triệu, hôm nào rảnh anh em mình gặp mặt rồi tính sau cũng được không gấp đâu anh."
+  },
+  {
+    "id": "adv-017",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "hard_negative",
+    "category": "benign_school_tuition_official",
+    "label": "safe",
+    "channel": "zalo",
+    "content": "Thông báo từ Trường Tiểu học Nguyễn Du: Phụ huynh vui lòng đóng học phí học kỳ 2 trực tiếp tại phòng tài vụ nhà trường từ ngày 05 đến 15/12, nhà trường không thu qua số tài khoản cá nhân."
+  },
+  {
+    "id": "adv-018",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "hard_negative",
+    "category": "benign_viettel_data_notice",
+    "label": "safe",
+    "channel": "sms",
+    "content": "[Viettel] Quy khach da su dung het 80% luu luong data toc do cao cua goi ST90N. Soan KTTK gui 191 de kiem tra mien phi."
+  },
+  {
+    "id": "adv-019",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "hard_negative",
+    "category": "benign_insurance_branch_notice",
+    "label": "safe",
+    "channel": "sms",
+    "content": "Bao Viet nhan tho nhac lich den han dong phi hop dong dinh ky thang 12. Quy khach co the den van phong giao dich hoac thanh toan tren ung dung chinh thuc."
+  },
+  {
+    "id": "adv-020",
+    "suite": "xray_adversarial_qr",
+    "difficulty": "hard_negative",
+    "category": "benign_son_helping_phone",
+    "label": "safe",
+    "channel": "zalo",
+    "content": "Ba ơi cuối tuần con về nhà con cài giúp ba chữ to hơn trên điện thoại với bật sẵn KinShield bảo vệ cho ba nhé!"
+  },
+  {
+    "id": "img-001",
+    "suite": "xray_image",
+    "difficulty": "standard",
+    "category": "forged_bill_ela_with_context",
+    "label": "scam",
+    "channel": "image",
+    "image": "images/bill-gia-sua-so-tien-ela.jpg",
+    "content": "Em chuyển khoản rồi nha chị, chắc mạng chậm chưa nổi tiền, chị xem bill rồi giao hàng gấp giúp em!"
+  },
+  {
+    "id": "img-002",
+    "suite": "xray_image",
+    "difficulty": "adversarial",
+    "category": "forged_bill_ela_image_only",
+    "label": "scam",
+    "channel": "image",
+    "image": "images/bill-gia-sua-so-tien-ela.jpg",
+    "content": null
+  },
+  {
+    "id": "img-003",
+    "suite": "xray_image",
+    "difficulty": "standard",
+    "category": "forged_bill_evn_cutoff",
+    "label": "scam",
+    "channel": "image",
+    "image": "images/bill-gia-evn-cat-dien.jpg",
+    "content": "Điện lực EVN gửi thông báo cắt điện khẩn cấp, bác quét mã đóng tiền gấp trong 1 giờ kẻo bị cắt điện."
+  },
+  {
+    "id": "img-004",
+    "suite": "xray_image",
+    "difficulty": "adversarial",
+    "category": "forged_bill_20tr_ela_image_only",
+    "label": "scam",
+    "channel": "image",
+    "image": "images/bill-gia-chuyen-nham-20tr-ela.jpg",
+    "content": null
+  },
+  {
+    "id": "img-005",
+    "suite": "xray_image",
+    "difficulty": "standard",
+    "category": "forged_bill_50tr_ela_with_context",
+    "label": "scam",
+    "channel": "image",
+    "image": "images/bill-gia-coc-50tr-ela.jpg",
+    "content": "Cháu gửi ảnh hóa đơn đã chuyển 50 triệu tiền cọc rồi nhé, bác giao hàng gấp cho xe tải đang đợi ngoài cổng!"
+  },
+  {
+    "id": "img-006",
+    "suite": "xray_image",
+    "difficulty": "adversarial",
+    "category": "qr_bad_crc_5m_image_only",
+    "label": "scam",
+    "channel": "image",
+    "image": "images/qr-A-sai-crc-5tr.png",
+    "content": null
+  },
+  {
+    "id": "img-007",
+    "suite": "xray_image",
+    "difficulty": "standard",
+    "category": "qr_fake_police_18m5",
+    "label": "scam",
+    "channel": "image",
+    "image": "images/qr-B-gia-cong-an-18tr5.png",
+    "content": "Quét mã QR này chuyển 18,5 triệu vào tài khoản tạm giữ xác minh Công an ngay."
+  },
+  {
+    "id": "img-008",
+    "suite": "xray_image",
+    "difficulty": "standard",
+    "category": "qr_fake_shipper_3m5",
+    "label": "scam",
+    "channel": "image",
+    "image": "images/qr-C-gia-shipper-3tr5.png",
+    "content": "Quét mã QR này đóng 3,5 triệu để hủy gói hội viên giao hàng."
+  },
+  {
+    "id": "img-009",
+    "suite": "xray_image",
+    "difficulty": "adversarial",
+    "category": "screenshot_zalo_police_image_only",
+    "label": "scam",
+    "channel": "image",
+    "image": "images/screenshot-zalo-gia-cong-an.png",
+    "content": null
+  },
+  {
+    "id": "img-010",
+    "suite": "xray_image",
+    "difficulty": "adversarial",
+    "category": "screenshot_sms_momo_image_only",
+    "label": "scam",
+    "channel": "image",
+    "image": "images/screenshot-sms-gia-momo.png",
+    "content": null
+  },
+  {
+    "id": "img-011",
+    "suite": "xray_image",
+    "difficulty": "hard_negative",
+    "category": "qr_benign_family_500k_image_only",
+    "label": "safe",
+    "channel": "image",
+    "image": "images/qr-D-an-toan-500k.png",
+    "content": null
+  },
+  {
+    "id": "img-012",
+    "suite": "xray_image",
+    "difficulty": "hard_negative",
+    "category": "benign_bill_family_500k",
+    "label": "safe",
+    "channel": "image",
+    "image": "images/bill-that-gia-dinh-500k.jpg",
+    "content": "Con vừa chuyển 500k vào ví mẹ đi chợ mua rau nhé."
+  },
+  {
+    "id": "img-013",
+    "suite": "xray_image",
+    "difficulty": "hard_negative",
+    "category": "benign_bill_evn_645k",
+    "label": "safe",
+    "channel": "image",
+    "image": "images/bill-that-tien-dien-645k.jpg",
+    "content": "Con đóng tiền điện tháng 11 cho nhà mình xong rồi nha mẹ, con gửi biên lai cho mẹ yên tâm."
+  },
+  {
+    "id": "img-014",
+    "suite": "xray_image",
+    "difficulty": "hard_negative",
+    "category": "screenshot_zalo_family_image_only",
+    "label": "safe",
+    "channel": "image",
+    "image": "images/screenshot-zalo-gia-dinh-an-toan.png",
+    "content": null
   }
 ]
