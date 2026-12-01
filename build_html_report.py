@@ -176,7 +176,7 @@ def build_html(root: Path | None = None) -> Path:
     }}
     h1 {{
       margin: 6px 0 8px;
-      font-family: Georgia, "Times New Roman", serif;
+      font-family: "Times New Roman", Cambria, Georgia, serif;
       font-size: 26px;
       font-weight: 700;
       color: var(--ink);
@@ -197,7 +197,7 @@ def build_html(root: Path | None = None) -> Path:
       font-size: 12px;
     }}
     h2 {{
-      font-family: Georgia, "Times New Roman", serif;
+      font-family: "Times New Roman", Cambria, Georgia, serif;
       font-size: 17px;
       font-weight: 700;
       margin: 26px 0 10px;
